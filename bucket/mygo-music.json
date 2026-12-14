@@ -1,6 +1,6 @@
 {
     "##": "NSIS installer, repacked as archive; `$PLUGINSDIR and Uninstall.exe are stripped in pre_install.",
-    "version": "0.1.26",
+    "version": "0.1.27",
     "description": "Native desktop music player for your own files, written in Go with MyGo. Local-first, no WebView.",
     "homepage": "https://music.egoist.dev",
     "license": {
@@ -9,12 +9,12 @@
     },
     "architecture": {
         "64bit": {
-            "url": "https://github.com/egoist/mygo-music/releases/download/v0.1.26/mygo-music-setup-0.1.26-amd64.exe#/dl.7z",
-            "hash": "1a2c8c341735630ddacf74a1399d630687c3c8e9974edcc94bc87865ddbdf68d"
+            "url": "https://github.com/egoist/mygo-music/releases/download/v0.1.27/mygo-music-setup-0.1.27-amd64.exe#/dl.7z",
+            "hash": "245e98395b0d6e25441a33533c7a32fdb9875f0a037c1e19dcd5c7cf1b307526"
         },
         "arm64": {
-            "url": "https://github.com/egoist/mygo-music/releases/download/v0.1.26/mygo-music-setup-0.1.26-arm64.exe#/dl.7z",
-            "hash": "0319ae9afebebd996d0032341ace582e50ffad147196dcfe08eaee1c9980f991"
+            "url": "https://github.com/egoist/mygo-music/releases/download/v0.1.27/mygo-music-setup-0.1.27-arm64.exe#/dl.7z",
+            "hash": "fdb13245de62dbaff093b748f7f055121134d0659cab57b75ff953ff1cae4737"
         }
     },
     "pre_install": "Remove-Item \"$dir\\`$PLUGINSDIR\", \"$dir\\Uninstall.exe\" -Force -Recurse -ErrorAction Ignore",
